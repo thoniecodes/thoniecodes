@@ -29,13 +29,13 @@
 <img alt="VS Code" src="https://img.shields.io/badge/-Visual%20Studio%20Code-007ACC?style=plastic&logo=visualstudiocode&logoColor=white" />
 
 
-### About Me: [fmhrs.github.io/public <img alt="Github Page" src="https://img.shields.io/badge/pages-000?style=plastic&logo=github&logoColor=white"/>](https://fmhrs.github.io/public)
+### About Me: [thoniecodes.github.io/public <img alt="Github Page" src="https://img.shields.io/badge/pages-000?style=plastic&logo=github&logoColor=white"/>](https://thoniecodes.github.io/public)
 
 
 
 
 <!--
-**fmhrs/fmhrs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**thoniecodes/thoniecodes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
